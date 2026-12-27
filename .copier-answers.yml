@@ -1,0 +1,12 @@
+# Written by Copier: change an answer with `copier update`, never here.
+_commit: v0.2.0
+_src_path: https://github.com/ontofora/template.git
+description: One SHACL 1.2 engine in Rust to validate RDF, derive data, render forms
+    and serve GraphQL
+kind: monorepo
+languages:
+- py
+- ts
+- rs
+name: scytale
+publish: []
